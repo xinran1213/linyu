@@ -126,3 +126,9 @@
 - [素材级] 《金晨新剧饰文物修复师杨昭演技口碑获赞》（手机新浪网，2026-11-27）  https://news.google.com/rss/articles/CBMicEFVX3lxTE45YmxZdGZaSUtxTUxlQWhLd3JUMko1blBvcXpZQ25VSkg5VFVKMmo5WnFEc3gwNWNKWHBBQW9uQVhDaWpkdEdmRnRXYUhXQVo4VTBmTXdReWFmS00tczBKb3JtZDNuSzd2c0N2WDdhcUk?oc=5
 - [素材级] 《金晨把悲伤演成习惯，文物修复师修得了器物修不了心|金晨|黄轩|不为人知的故事|杨昭_新浪新闻》（新浪网，2026-11-27）  https://news.google.com/rss/articles/CBMiY0FVX3lxTE54MzFsQVc0eTg5b0NSN08xMXdZaDRnN1pXMFlidkxkZ19OWWpqZ2JBdzVINUc0YnBlNlB3aURPYVowb2hvQUo4bFA5bmNSTGE4RFRvMGNTakdHM1ZlTEE5SjBqTQ?oc=5
 - [素材级] 《解密文物修复背后的故事，《文物医生：当国宝遇见非遗与科技》出版》（正观新闻，2026-11-27）  https://news.google.com/rss/articles/CBMiWEFVX3lxTFA1Y3JoU3dlMWZSRXVCek9KYWFmVU5XejR1eE1abUZUV0pxeW5LTTZqdDZ4QjFoOG0tM0FVejdXSE5mMEIwSXUtTG1samh6NFNtNnNoLUVYQkI?oc=5
+
+## 2026-11-29
+
+- [素材级] 《“九州攸同——周秦汉唐文物特展”在广西博物馆开展》（人民网，2026-11-27）  https://news.google.com/rss/articles/CBMiakFVX3lxTE5jWUhXd0E0eWxhVU9wZ0p5OWx4RE80OEg5QTJsQ0tLVjJHRlVoRG1NNE0tZUZpdTZUTUk5TGYzZlBZZkVVTEkwTEF5UUJFSFhzcnp5QVViOUU2emlhbXFoX25zUC1Qa2dkNHc?oc=5
+- [素材级] 《不为人知的故事卧底文物修复师设定引期待》（手机新浪网，2026-11-28）  https://news.google.com/rss/articles/CBMic0FVX3lxTE16WmlidE9ULTV4d1VkdjhhcEp2VWxhSkljUmRPakNvMnJNN0tnUGdKYUh4ZHdaWXBBN21CQjZrRng1RmswdEtaYkVmRnNveWxqTWZQZW9hVnhlM25XNmxDUzRNMk1OSTRKZ3N0OE9EMldRcWc?oc=5
+- [素材级] 《金晨新剧霸气护弟，文物修复师杨昭护短气场全开》（手机新浪网，2026-11-27）  https://news.google.com/rss/articles/CBMickFVX3lxTFBqRUZyQ3UtTFdEX1pHdFlrd0E2YW9WRVE0MFdyM1lZb1JobENubHc0OERlWjdnZ1dBZndjUWhCTFFUa0RFMl9aNUZmUHlBU3ZDX3BNRWpUQjhUX3VWczIwNVZLd2dabzFXT2ZCZS1HVjhaQQ?oc=5
