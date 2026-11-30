@@ -132,3 +132,8 @@
 - [素材级] 《“九州攸同——周秦汉唐文物特展”在广西博物馆开展》（人民网，2026-11-27）  https://news.google.com/rss/articles/CBMiakFVX3lxTE5jWUhXd0E0eWxhVU9wZ0p5OWx4RE80OEg5QTJsQ0tLVjJHRlVoRG1NNE0tZUZpdTZUTUk5TGYzZlBZZkVVTEkwTEF5UUJFSFhzcnp5QVViOUU2emlhbXFoX25zUC1Qa2dkNHc?oc=5
 - [素材级] 《不为人知的故事卧底文物修复师设定引期待》（手机新浪网，2026-11-28）  https://news.google.com/rss/articles/CBMic0FVX3lxTE16WmlidE9ULTV4d1VkdjhhcEp2VWxhSkljUmRPakNvMnJNN0tnUGdKYUh4ZHdaWXBBN21CQjZrRng1RmswdEtaYkVmRnNveWxqTWZQZW9hVnhlM25XNmxDUzRNMk1OSTRKZ3N0OE9EMldRcWc?oc=5
 - [素材级] 《金晨新剧霸气护弟，文物修复师杨昭护短气场全开》（手机新浪网，2026-11-27）  https://news.google.com/rss/articles/CBMickFVX3lxTFBqRUZyQ3UtTFdEX1pHdFlrd0E2YW9WRVE0MFdyM1lZb1JobENubHc0OERlWjdnZ1dBZndjUWhCTFFUa0RFMl9aNUZmUHlBU3ZDX3BNRWpUQjhUX3VWczIwNVZLd2dabzFXT2ZCZS1HVjhaQQ?oc=5
+
+## 2026-11-30
+
+- [素材级] 《匠心守护湖湘文脉 60余名文博能手比拼文物修复与保护技能》（红网，2026-11-29）  https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5weGZpY0RWb2JrNmpyYUhaT1pkTVo2eTduNlhOaTVTYUVQZXhiT01oU1Z4UmJXLS1JZzNmdzdiTGs5R28zUXBMWGlGcG5mTk1sdjVQVXM1YTR6cHRhckJiT0hVSTFSUVE?oc=5
+- [素材级] 《给文物做全方位“体检” 科技考古揭开吐谷浑王族墓葬群神秘面纱_综合要闻_HRB蓝网》（哈尔滨广播电视台，2026-11-28）  https://news.google.com/rss/articles/CBMiZkFVX3lxTFA3bkFxNWFYY2VVcGd3VXExdmtoU3VaUlZGbzJuVnBPQ3JiWDhVMDJUTmF5M2FfT2xmSEk5bXZFUDNSRTd2bURpakZ4bzN4XzRhWktSQ1RYdXNuTEhRc1VqVDBmb2FaUQ?oc=5
