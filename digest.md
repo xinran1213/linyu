@@ -137,3 +137,9 @@
 
 - [素材级] 《匠心守护湖湘文脉 60余名文博能手比拼文物修复与保护技能》（红网，2026-11-29）  https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5weGZpY0RWb2JrNmpyYUhaT1pkTVo2eTduNlhOaTVTYUVQZXhiT01oU1Z4UmJXLS1JZzNmdzdiTGs5R28zUXBMWGlGcG5mTk1sdjVQVXM1YTR6cHRhckJiT0hVSTFSUVE?oc=5
 - [素材级] 《给文物做全方位“体检” 科技考古揭开吐谷浑王族墓葬群神秘面纱_综合要闻_HRB蓝网》（哈尔滨广播电视台，2026-11-28）  https://news.google.com/rss/articles/CBMiZkFVX3lxTFA3bkFxNWFYY2VVcGd3VXExdmtoU3VaUlZGbzJuVnBPQ3JiWDhVMDJUTmF5M2FfT2xmSEk5bXZFUDNSRTd2bURpakZ4bzN4XzRhWktSQ1RYdXNuTEhRc1VqVDBmb2FaUQ?oc=5
+
+## 2026-12-01
+
+- [素材级] 《修复一片残瓷，读懂一份敬畏——莱芜职业技术学院把思政融进文物修复课堂》（济南新闻，2026-12-01）  https://news.google.com/rss/articles/CBMiZEFVX3lxTE9mblkxdUVWNEhiTGFMb1lEZXFRNGQzUHFYMUpFVU5GWXhlcVlCT1NrZnpkeVhUbjFSbVFIRUFZbW85OTk2ZkNzay1tOXpsSDhrYzNCVW1DU2lFSE5HYlpYbFhDdG0?oc=5
+- [素材级] 《杨昭陈铭生三年分离重逢，文物修复师与缉毒卧底爱情》（手机新浪网，2026-12-01）  https://news.google.com/rss/articles/CBMic0FVX3lxTE5ud1ZzdU1aUW1VUElBU1RCelFaSExjQllFVm12UDIzQ19aZE1YNWE0dGI1UzFIbzJKQlB5UFJHWkllZWplZnZnTDhqSk52ZURNam5XY2Z5YjVDWjRYYUpKRlZEaFEwY1RVNkNGZGRrdGViTG8?oc=5
+- [素材级] 《14小时实操比拼！三大文物修复赛项尽展工匠风采》（华声在线，2026-11-30）  https://news.google.com/rss/articles/CBMiX0FVX3lxTFBTX1N2SEppaGVjS29hZE4yeUxWRmhsSFNPd1JmV1NHWTE1cHRaUEl5OHlXMzU5TkRtWlh3anNIZFRoN1ZDTy1HVTNHa2FldnQ5azBRWXJ2WC1vMXY1Nk13?oc=5
