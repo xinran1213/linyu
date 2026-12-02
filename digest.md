@@ -143,3 +143,8 @@
 - [素材级] 《修复一片残瓷，读懂一份敬畏——莱芜职业技术学院把思政融进文物修复课堂》（济南新闻，2026-12-01）  https://news.google.com/rss/articles/CBMiZEFVX3lxTE9mblkxdUVWNEhiTGFMb1lEZXFRNGQzUHFYMUpFVU5GWXhlcVlCT1NrZnpkeVhUbjFSbVFIRUFZbW85OTk2ZkNzay1tOXpsSDhrYzNCVW1DU2lFSE5HYlpYbFhDdG0?oc=5
 - [素材级] 《杨昭陈铭生三年分离重逢，文物修复师与缉毒卧底爱情》（手机新浪网，2026-12-01）  https://news.google.com/rss/articles/CBMic0FVX3lxTE5ud1ZzdU1aUW1VUElBU1RCelFaSExjQllFVm12UDIzQ19aZE1YNWE0dGI1UzFIbzJKQlB5UFJHWkllZWplZnZnTDhqSk52ZURNam5XY2Z5YjVDWjRYYUpKRlZEaFEwY1RVNkNGZGRrdGViTG8?oc=5
 - [素材级] 《14小时实操比拼！三大文物修复赛项尽展工匠风采》（华声在线，2026-11-30）  https://news.google.com/rss/articles/CBMiX0FVX3lxTFBTX1N2SEppaGVjS29hZE4yeUxWRmhsSFNPd1JmV1NHWTE1cHRaUEl5OHlXMzU5TkRtWlh3anNIZFRoN1ZDTy1HVTNHa2FldnQ5azBRWXJ2WC1vMXY1Nk13?oc=5
+
+## 2026-12-03
+
+- [素材级] 《《鄂州市博物馆馆藏青铜器保护修复报告》正式出版发行》（微博，2026-11-30）  https://news.google.com/rss/articles/CBMibkFVX3lxTFAwOTVSZGNLTk5Ga2FuT2JPeVhKLWpESE4xemg4b3hOYkF0SE1US2lydzBDalNlRV9IZUJXbkQ2NmhMeDNhN05aaFpTQXotOVFlRXBWU1RsaUlkbWp3MWNzMmRnQmV5N25wVElDM05n?oc=5
+- [素材级] 《美国大使游国家博物馆 聚焦回归失落高棉文物》（柬中時報，2026-11-30）  https://news.google.com/rss/articles/CBMiR0FVX3lxTFBJSThTVHVsRE1QVFBmdEtXZ3dkYUhpTjVBZExlMlFDUHJ4ZVJlcjFCd0lfV3VpaTNmZ3FPbEw1M1ZZVEZnY1dN?oc=5
