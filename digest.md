@@ -148,3 +148,8 @@
 
 - [素材级] 《《鄂州市博物馆馆藏青铜器保护修复报告》正式出版发行》（微博，2026-11-30）  https://news.google.com/rss/articles/CBMibkFVX3lxTFAwOTVSZGNLTk5Ga2FuT2JPeVhKLWpESE4xemg4b3hOYkF0SE1US2lydzBDalNlRV9IZUJXbkQ2NmhMeDNhN05aaFpTQXotOVFlRXBWU1RsaUlkbWp3MWNzMmRnQmV5N25wVElDM05n?oc=5
 - [素材级] 《美国大使游国家博物馆 聚焦回归失落高棉文物》（柬中時報，2026-11-30）  https://news.google.com/rss/articles/CBMiR0FVX3lxTFBJSThTVHVsRE1QVFBmdEtXZ3dkYUhpTjVBZExlMlFDUHJ4ZVJlcjFCd0lfV3VpaTNmZ3FPbEw1M1ZZVEZnY1dN?oc=5
+
+## 2026-12-04
+
+- [素材级] 《卧底缉毒警断腿隐姓三年，文物修复师遇见再赴前线》（手机新浪网，2026-12-03）  https://news.google.com/rss/articles/CBMic0FVX3lxTE55ZjVYWlRhczBMRTVXbjVwSGFZeWtEbkFFQ25RNW9Jb0lLSWZGM2NUZTdCd1hWdlJNVGcwS0pXZFZFWllWdHIyd0ZMcnVzNkh2dGlXcnFJeGdUQ3ZrMEJ1MG9WRFNVLTlSblNaX1pmYkZ0dmc?oc=5
+- [素材级] 《《博物馆是看文物，还是看电脑？——瑞典博物馆在AI时代的文化困局》》（北欧时报，2026-12-04）  https://news.google.com/rss/articles/CBMihgFBVV95cUxQQWh5ZWpFSUFaOWxlV3NGQmtOMU94dVpEUzBFb0pOTjB5Z0VuOFV1UUZTWGFvWmZhQWhxLUc3bmJtZ3llQnlyVzVwR21MWkhxTTlGMk5BQW9RczBhRER5bjA2bjJYUTIzV3BjYmtIV0F5MXVVZUE3YW1qYVg5UEFTTDhSb2xwQQ?oc=5
