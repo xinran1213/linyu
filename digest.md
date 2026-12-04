@@ -153,3 +153,7 @@
 
 - [素材级] 《卧底缉毒警断腿隐姓三年，文物修复师遇见再赴前线》（手机新浪网，2026-12-03）  https://news.google.com/rss/articles/CBMic0FVX3lxTE55ZjVYWlRhczBMRTVXbjVwSGFZeWtEbkFFQ25RNW9Jb0lLSWZGM2NUZTdCd1hWdlJNVGcwS0pXZFZFWllWdHIyd0ZMcnVzNkh2dGlXcnFJeGdUQ3ZrMEJ1MG9WRFNVLTlSblNaX1pmYkZ0dmc?oc=5
 - [素材级] 《《博物馆是看文物，还是看电脑？——瑞典博物馆在AI时代的文化困局》》（北欧时报，2026-12-04）  https://news.google.com/rss/articles/CBMihgFBVV95cUxQQWh5ZWpFSUFaOWxlV3NGQmtOMU94dVpEUzBFb0pOTjB5Z0VuOFV1UUZTWGFvWmZhQWhxLUc3bmJtZ3llQnlyVzVwR21MWkhxTTlGMk5BQW9RczBhRER5bjA2bjJYUTIzV3BjYmtIV0F5MXVVZUE3YW1qYVg5UEFTTDhSb2xwQQ?oc=5
+
+## 2026-12-04
+
+- （今日无符合条件的新条目）
