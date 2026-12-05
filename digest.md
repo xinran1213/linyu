@@ -157,3 +157,7 @@
 ## 2026-12-04
 
 - （今日无符合条件的新条目）
+
+## 2026-12-05
+
+- [素材级] 《从“看文物”到“读文明” 前海博物馆打造一体化数智底座》（中国新闻网，2026-12-04）  https://news.google.com/rss/articles/CBMiaEFVX3lxTE15NnN6Tlg3dWRWcWEtT2ZjdlliSk5EMFZOQjFMZWZoVFRmdnYzVXRWSmhJcE05Y0ZyQ1NOVHpTMnczZGV4aVRrOWplZ25uazF5Ump3TVpQNDVoTzYtUnpnWXAzTXluRkc4?oc=5
