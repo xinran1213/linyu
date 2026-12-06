@@ -161,3 +161,9 @@
 ## 2026-12-05
 
 - [素材级] 《从“看文物”到“读文明” 前海博物馆打造一体化数智底座》（中国新闻网，2026-12-04）  https://news.google.com/rss/articles/CBMiaEFVX3lxTE15NnN6Tlg3dWRWcWEtT2ZjdlliSk5EMFZOQjFMZWZoVFRmdnYzVXRWSmhJcE05Y0ZyQ1NOVHpTMnczZGV4aVRrOWplZ25uazF5Ump3TVpQNDVoTzYtUnpnWXAzTXluRkc4?oc=5
+
+## 2026-12-06
+
+- [素材级] 《南京博物院院长王奇志被免职》（观察者网，2026-12-06）  https://news.google.com/rss/articles/CBMiZkFVX3lxTE5TUC1qT29QMTlrN3lQci1zWnlxMGtZRmJYajF3MFI5S19QRWJiYWc2a2tGbUtKZWhBVnFJdWY3b1ZHNHE4ZFBvNzEtd09sSmR6V0lKYVdBT0gteHdnNGxGSEJvNzg1QQ?oc=5
+- [素材级] 《南京博物院徐湖平院长家并非独栋，也不是bd房》（网易新闻客户端，2026-12-05）  https://news.google.com/rss/articles/CBMiZEFVX3lxTE5kcFY2QjRnYjhnc19ERnhmMmRRUWlsZmJOaE5TX3dGX04ycmdUdjN0Q3pwZlhDZXNyZlhmVTNsSU9ROEdkRnlyVE1zOENIRm9kcmI3U1ZqRDZaTDh1R3RsQWZlMEQ?oc=5
+- [素材级] 《连玻璃内侧都积满灰，这家博物院配叫博物院吗？|南京博物院|王奇志|免职|玻璃》（新浪网，2026-12-05）  https://news.google.com/rss/articles/CBMiY0FVX3lxTE8xdl9WU0FrX0d3YUw2ZmRoUWtLZmh6VWNUd1FfcXpZeG9CS3lfTE5KcThKbzdsbTg3d2VKeFJLLVFzUXdITWdFRzZLZEhnRWZzQmFmZlVyTGNTaVYzZnhISFB1aw?oc=5
