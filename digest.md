@@ -167,3 +167,9 @@
 - [素材级] 《南京博物院院长王奇志被免职》（观察者网，2026-12-06）  https://news.google.com/rss/articles/CBMiZkFVX3lxTE5TUC1qT29QMTlrN3lQci1zWnlxMGtZRmJYajF3MFI5S19QRWJiYWc2a2tGbUtKZWhBVnFJdWY3b1ZHNHE4ZFBvNzEtd09sSmR6V0lKYVdBT0gteHdnNGxGSEJvNzg1QQ?oc=5
 - [素材级] 《南京博物院徐湖平院长家并非独栋，也不是bd房》（网易新闻客户端，2026-12-05）  https://news.google.com/rss/articles/CBMiZEFVX3lxTE5kcFY2QjRnYjhnc19ERnhmMmRRUWlsZmJOaE5TX3dGX04ycmdUdjN0Q3pwZlhDZXNyZlhmVTNsSU9ROEdkRnlyVE1zOENIRm9kcmI3U1ZqRDZaTDh1R3RsQWZlMEQ?oc=5
 - [素材级] 《连玻璃内侧都积满灰，这家博物院配叫博物院吗？|南京博物院|王奇志|免职|玻璃》（新浪网，2026-12-05）  https://news.google.com/rss/articles/CBMiY0FVX3lxTE8xdl9WU0FrX0d3YUw2ZmRoUWtLZmh6VWNUd1FfcXpZeG9CS3lfTE5KcThKbzdsbTg3d2VKeFJLLVFzUXdITWdFRzZLZEhnRWZzQmFmZlVyTGNTaVYzZnhISFB1aw?oc=5
+
+## 2026-12-07
+
+- [素材级] 《考古发掘出土文物最多的十座古墓》（腾讯新闻，2026-12-05）  https://news.google.com/rss/articles/CBMiVkFVX3lxTE44Tk5OZlljY1ZNNkJ5Rm5jaGE5WmdSTnBvaEI1YlE5ZEdnU1NWcVBKcnUwUXhweUdaMEZBREFFVE1nZGZLb21ubGVpa3dnWGpfV3JVcXBB?oc=5
+- [素材级] 《南京博物院院长王奇志被免职，在任期间南博爆出“明代名作现身拍卖市场”一事》（上观新闻，2026-12-05）  https://news.google.com/rss/articles/CBMiWkFVX3lxTE84RXR5UndidXV6aTNyNlg4SEN0R2ZNSUI4ZVVSZHZlZjdaMWJmS0xpZkNSQkl0d0U0VVpUSC15aXY3OWg3aUg4T2c4Wkgxa2laZmQ2SFc4SVFZUQ?oc=5
+- [素材级] 《院长被免职的喧嚣里，西汉漆盾上的云气仍在流动|南京博物院|王奇志|羽人鸟兽云气纹漆盾|云飞扬_新浪新闻》（新浪网，2026-12-05）  https://news.google.com/rss/articles/CBMiY0FVX3lxTE5XcVREbnRraWZ3LWVfXzNnM2FRaGtwRzVfa0I4b095MU43dlBrOGtsZDljQzh2SWNkalJKR3UwYXhNYUdBbmQ2cmxIcjJQbkJkd0FFTVgyOFROWExic183RmZWYw?oc=5
