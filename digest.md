@@ -173,3 +173,9 @@
 - [素材级] 《考古发掘出土文物最多的十座古墓》（腾讯新闻，2026-12-05）  https://news.google.com/rss/articles/CBMiVkFVX3lxTE44Tk5OZlljY1ZNNkJ5Rm5jaGE5WmdSTnBvaEI1YlE5ZEdnU1NWcVBKcnUwUXhweUdaMEZBREFFVE1nZGZLb21ubGVpa3dnWGpfV3JVcXBB?oc=5
 - [素材级] 《南京博物院院长王奇志被免职，在任期间南博爆出“明代名作现身拍卖市场”一事》（上观新闻，2026-12-05）  https://news.google.com/rss/articles/CBMiWkFVX3lxTE84RXR5UndidXV6aTNyNlg4SEN0R2ZNSUI4ZVVSZHZlZjdaMWJmS0xpZkNSQkl0d0U0VVpUSC15aXY3OWg3aUg4T2c4Wkgxa2laZmQ2SFc4SVFZUQ?oc=5
 - [素材级] 《院长被免职的喧嚣里，西汉漆盾上的云气仍在流动|南京博物院|王奇志|羽人鸟兽云气纹漆盾|云飞扬_新浪新闻》（新浪网，2026-12-05）  https://news.google.com/rss/articles/CBMiY0FVX3lxTE5XcVREbnRraWZ3LWVfXzNnM2FRaGtwRzVfa0I4b095MU43dlBrOGtsZDljQzh2SWNkalJKR3UwYXhNYUdBbmQ2cmxIcjJQbkJkd0FFTVgyOFROWExic183RmZWYw?oc=5
+
+## 2026-12-08
+
+- [素材级] 《南京博物院院长王奇志被免职，其在任期间南博曾发生馆藏名画流入拍卖市场事件》（腾讯新闻，2026-12-05）  https://news.google.com/rss/articles/CBMiVkFVX3lxTFA3cUtQMlJMV3lSOWNDYW00YTRrbU9aUThpM3hZQVUxa3pORHI4Wm1NM1dCZ3k5MmFzREJtZ2VzNWtQVWFDa1QzcnBrMFBoNkR2c0lGeU9n?oc=5
+- [素材级] 《中国古代百戏文物展在国家博物馆展出》（央广网，2026-12-08）  https://news.google.com/rss/articles/CBMickFVX3lxTFBRcF9Telo1U0xlbHNLS0VsalB1bUtfdnpJa1h4eVEtMmJ6QUlvb2hLVnE1UG5jRnFyOE9iYUllT2dYVFVoNWp1VzZESmZMUkpXSlQtdzlIcVpkYnVuLUZCdEhDYTBpZXVJeVJtMVVTbUhiQQ?oc=5
+- [素材级] 《暑假博物馆之旅骑行怎么安排？4城实测+3条爆款路线，分人群答案来了+FAQ》（新浪网，2026-12-08）  https://news.google.com/rss/articles/CBMiX0FVX3lxTE9xMllHNnQzbWpWOEt1QWV1MFI1QnNGUVFHRFhyLWFWRE9fQlBxaWR2QTJKWnhSUHpVRGVKVXlTU0kzdG1pUUNsQ0hUbmN2VnJjRHVIQ1JRWkFxLUpma0l3?oc=5
