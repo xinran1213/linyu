@@ -179,3 +179,9 @@
 - [素材级] 《南京博物院院长王奇志被免职，其在任期间南博曾发生馆藏名画流入拍卖市场事件》（腾讯新闻，2026-12-05）  https://news.google.com/rss/articles/CBMiVkFVX3lxTFA3cUtQMlJMV3lSOWNDYW00YTRrbU9aUThpM3hZQVUxa3pORHI4Wm1NM1dCZ3k5MmFzREJtZ2VzNWtQVWFDa1QzcnBrMFBoNkR2c0lGeU9n?oc=5
 - [素材级] 《中国古代百戏文物展在国家博物馆展出》（央广网，2026-12-08）  https://news.google.com/rss/articles/CBMickFVX3lxTFBRcF9Telo1U0xlbHNLS0VsalB1bUtfdnpJa1h4eVEtMmJ6QUlvb2hLVnE1UG5jRnFyOE9iYUllT2dYVFVoNWp1VzZESmZMUkpXSlQtdzlIcVpkYnVuLUZCdEhDYTBpZXVJeVJtMVVTbUhiQQ?oc=5
 - [素材级] 《暑假博物馆之旅骑行怎么安排？4城实测+3条爆款路线，分人群答案来了+FAQ》（新浪网，2026-12-08）  https://news.google.com/rss/articles/CBMiX0FVX3lxTE9xMllHNnQzbWpWOEt1QWV1MFI1QnNGUVFHRFhyLWFWRE9fQlBxaWR2QTJKWnhSUHpVRGVKVXlTU0kzdG1pUUNsQ0hUbmN2VnJjRHVIQ1JRWkFxLUpma0l3?oc=5
+
+## 2026-12-09
+
+- [素材级] 《江苏省政府免去南京博物院院长王奇志职务，上任仅约一年》（新浪网，2026-12-07）  https://news.google.com/rss/articles/CBMickFVX3lxTE5kUlNIYndfeVlPQmkyUDhqS2hKcGU2VnZSMmkwQmRIZXVoUXMzT0h6NDZRRzBuM2E5NmhSeGpZTDdVNDQ4OHgtNF9rMUI3WkRKWExZYjI5ck9sMWhHbVlhWkMwU2szRF9fY2lRREx6SHUwZw?oc=5
+- [素材级] 《“大馆带小馆” 四川中小博物馆精品文物集中亮相》（中国新闻网，2026-12-08）  https://news.google.com/rss/articles/CBMiakFVX3lxTFB5bnFaS1lqZWZhZkZUblZmaGNBdnpkODl6WXFBUGJNcnl6RWpMcVFINE9QNU93VFNucWJrc0l0N1NfMThmQWpXM1VNX0JSajRxNlRpa2NuWmxSSUJEbzdPMjlodkNDUFBCVkE?oc=5
+- [素材级] 《辽宁省博物馆陈列的永乐青花缠枝花卉纹花口盘… ​》（新浪网，2026-12-07）  https://news.google.com/rss/articles/CBMiY0FVX3lxTE5Va3BqVndDeVpqNGRDeFVfb2tKME9TM0tUT3RRQU5ma3JiR25ZSUlMN3FHRXFDQmJnb21GNmFQVXVGcUc4NlV3NDZpX3N1U3pGQXFndURyOUlmWmE1VUxKZFltTQ?oc=5
