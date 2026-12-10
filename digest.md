@@ -185,3 +185,8 @@
 - [素材级] 《江苏省政府免去南京博物院院长王奇志职务，上任仅约一年》（新浪网，2026-12-07）  https://news.google.com/rss/articles/CBMickFVX3lxTE5kUlNIYndfeVlPQmkyUDhqS2hKcGU2VnZSMmkwQmRIZXVoUXMzT0h6NDZRRzBuM2E5NmhSeGpZTDdVNDQ4OHgtNF9rMUI3WkRKWExZYjI5ck9sMWhHbVlhWkMwU2szRF9fY2lRREx6SHUwZw?oc=5
 - [素材级] 《“大馆带小馆” 四川中小博物馆精品文物集中亮相》（中国新闻网，2026-12-08）  https://news.google.com/rss/articles/CBMiakFVX3lxTFB5bnFaS1lqZWZhZkZUblZmaGNBdnpkODl6WXFBUGJNcnl6RWpMcVFINE9QNU93VFNucWJrc0l0N1NfMThmQWpXM1VNX0JSajRxNlRpa2NuWmxSSUJEbzdPMjlodkNDUFBCVkE?oc=5
 - [素材级] 《辽宁省博物馆陈列的永乐青花缠枝花卉纹花口盘… ​》（新浪网，2026-12-07）  https://news.google.com/rss/articles/CBMiY0FVX3lxTE5Va3BqVndDeVpqNGRDeFVfb2tKME9TM0tUT3RRQU5ma3JiR25ZSUlMN3FHRXFDQmJnb21GNmFQVXVGcUc4NlV3NDZpX3N1U3pGQXFndURyOUlmWmE1VUxKZFltTQ?oc=5
+
+## 2026-12-10
+
+- [素材级·她的近况] 《2027年全国硕士研究生招生考试（初试）倒计时，请考生提前准备》（北京市人民政府门户网站，2026-12-10）  https://news.google.com/rss/articles/CBMif0FVX3lxTE95WmVmdFRkb01sc2N2NE9UczREMElPRDBqSjJSUndWTXVBbEV6SVNha1NZaUJmd2Z6VUJLNEVsVkhHV08wdldOMEJpWW5keThVdk1Xa3B5M0NZN2JOOFZSYUpQZWJSQjdhY2lNbVU3b1FhYVlXYnZoZU1kYzZkSlU?oc=5
+- [素材级] 《“科技+手艺”赋予文物第二次生命 ——莱芜职业技术学院深耕文物修复与保护领域》（西藏自治区科学技术厅，2026-12-10）  https://news.google.com/rss/articles/CBMickFVX3lxTE1xUWJYZUszN0JXdHNSbjJQOW5xYmR3M05xUm5HcGdVQVVOY3pkNmE1MzlENnZHYmtMWFJmeERMMnliRXBJTklfRVBtTkNOajBINURfS19CYkJkSF81Q1ZpbnZXbmx3dktyWlA2ZTVXVzJVQQ?oc=5
