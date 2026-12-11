@@ -190,3 +190,7 @@
 
 - [素材级·她的近况] 《2027年全国硕士研究生招生考试（初试）倒计时，请考生提前准备》（北京市人民政府门户网站，2026-12-10）  https://news.google.com/rss/articles/CBMif0FVX3lxTE95WmVmdFRkb01sc2N2NE9UczREMElPRDBqSjJSUndWTXVBbEV6SVNha1NZaUJmd2Z6VUJLNEVsVkhHV08wdldOMEJpWW5keThVdk1Xa3B5M0NZN2JOOFZSYUpQZWJSQjdhY2lNbVU3b1FhYVlXYnZoZU1kYzZkSlU?oc=5
 - [素材级] 《“科技+手艺”赋予文物第二次生命 ——莱芜职业技术学院深耕文物修复与保护领域》（西藏自治区科学技术厅，2026-12-10）  https://news.google.com/rss/articles/CBMickFVX3lxTE1xUWJYZUszN0JXdHNSbjJQOW5xYmR3M05xUm5HcGdVQVVOY3pkNmE1MzlENnZHYmtMWFJmeERMMnliRXBJTklfRVBtTkNOajBINURfS19CYkJkSF81Q1ZpbnZXbmx3dktyWlA2ZTVXVzJVQQ?oc=5
+
+## 2026-12-11
+
+- [素材级·她的近况] 《卡里突然多了300元，这所大学为考研学子花式送温暖 - 人民网》（人民网-上海频道，2026-12-09）  https://news.google.com/rss/articles/CBMiakFVX3lxTE81eEJfZ1lrVHMwZGtFM3FMT3RoRFA0d2d3TkVYZllDdW9HVDJHQVphTmNPOFpleXp3QURDVjUyWUN3RTVQU3ZlRnNKSFVINkJTOXBTS1NBQU9kVG5xeGI3RFRUWDVWTGhZRFE?oc=5
