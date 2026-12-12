@@ -194,3 +194,8 @@
 ## 2026-12-11
 
 - [素材级·她的近况] 《卡里突然多了300元，这所大学为考研学子花式送温暖 - 人民网》（人民网-上海频道，2026-12-09）  https://news.google.com/rss/articles/CBMiakFVX3lxTE81eEJfZ1lrVHMwZGtFM3FMT3RoRFA0d2d3TkVYZllDdW9HVDJHQVphTmNPOFpleXp3QURDVjUyWUN3RTVQU3ZlRnNKSFVINkJTOXBTS1NBQU9kVG5xeGI3RFRUWDVWTGhZRFE?oc=5
+
+## 2026-12-12
+
+- [素材级] 《“文物研究鉴定赋能博物馆展览阐释”学术讲座在天水市博物馆开讲(图)》（天水在线，2026-12-11）  https://news.google.com/rss/articles/CBMickFVX3lxTE5SUVRLZkFQNWFRQnc4T3FpdU1zSGY5MU15djJQU2FTNlRJRWs0SXR5RElydjJ2SGdyOXBlQmJSVjR0NUpxaG9sOXlDdFB2TFVUcHI2M0JWRzRLd0dSQ1N0OU0xX2hPZGhIS2VkTWdYekNkUQ?oc=5
+- [素材级·她的近况] 《致2027年北京研考考生的一封信》（北京市人民政府门户网站，2026-12-10）  https://news.google.com/rss/articles/CBMif0FVX3lxTE5EcnNfd0tBSFdjRDg0ejhpeE9RTE9Vd0xNeURwU3FCZlRJTUpacG1qbG5NRDA1QWJUeHZBQm9oOG5HMmU5bk54MzZzeHpFQ0hQczFjZXI1OUdMN1gyTC1NTUNCMFBVeFZYelRldjBrdUZXbnhrYnZEM1pVSHA4VEk?oc=5
