@@ -199,3 +199,7 @@
 
 - [素材级] 《“文物研究鉴定赋能博物馆展览阐释”学术讲座在天水市博物馆开讲(图)》（天水在线，2026-12-11）  https://news.google.com/rss/articles/CBMickFVX3lxTE5SUVRLZkFQNWFRQnc4T3FpdU1zSGY5MU15djJQU2FTNlRJRWs0SXR5RElydjJ2SGdyOXBlQmJSVjR0NUpxaG9sOXlDdFB2TFVUcHI2M0JWRzRLd0dSQ1N0OU0xX2hPZGhIS2VkTWdYekNkUQ?oc=5
 - [素材级·她的近况] 《致2027年北京研考考生的一封信》（北京市人民政府门户网站，2026-12-10）  https://news.google.com/rss/articles/CBMif0FVX3lxTE5EcnNfd0tBSFdjRDg0ejhpeE9RTE9Vd0xNeURwU3FCZlRJTUpacG1qbG5NRDA1QWJUeHZBQm9oOG5HMmU5bk54MzZzeHpFQ0hQczFjZXI1OUdMN1gyTC1NTUNCMFBVeFZYelRldjBrdUZXbnhrYnZEM1pVSHA4VEk?oc=5
+
+## 2026-12-13
+
+- [素材级] 《馆藏文物预防性保护系列标准高级研修班在上海博物馆东馆举办》（新浪财经，2026-12-12）  https://news.google.com/rss/articles/CBMieEFVX3lxTE5JTERXOUJFX1d5ZE9Wd2FYbG1DUWxLS3NjNUtoR1hSWTdXc2YteldDQXVoNGVPa3dRckJ5c3F3WXQ5WGJHSXlHTVBROHBuQ3N0amtVNDVkZVdVTmZ3ZlF0eDJvQV8yS0RBS2RtU0xxekRpNTRnOXotNA?oc=5
