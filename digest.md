@@ -203,3 +203,7 @@
 ## 2026-12-13
 
 - [素材级] 《馆藏文物预防性保护系列标准高级研修班在上海博物馆东馆举办》（新浪财经，2026-12-12）  https://news.google.com/rss/articles/CBMieEFVX3lxTE5JTERXOUJFX1d5ZE9Wd2FYbG1DUWxLS3NjNUtoR1hSWTdXc2YteldDQXVoNGVPa3dRckJ5c3F3WXQ5WGJHSXlHTVBROHBuQ3N0amtVNDVkZVdVTmZ3ZlF0eDJvQV8yS0RBS2RtU0xxekRpNTRnOXotNA?oc=5
+
+## 2026-12-14
+
+- （今日无符合条件的新条目）
