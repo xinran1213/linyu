@@ -212,3 +212,8 @@
 
 - [素材级] 《多件海外文物首次亮相中国 湖南省博物馆“地球之灵——世界玉文化展”开幕》（华声在线，2026-12-15）  https://news.google.com/rss/articles/CBMiX0FVX3lxTE92blYwZ3RTS043MF9iU3JhekZoelR4dFVVLXk3bElXbS1MR2VnWUc3M2NQQXE0VHBTSHdhUWJVOWpfYUotUnRySDJFcTdhOXdRYS1PS3ZzNDdMSkw0XzVr?oc=5
 - [素材级] 《促金马士旧站升格铁路博物馆 伍薪荣：保存铁路历史文物》（诗华日报，2026-12-15）  https://news.google.com/rss/articles/CBMiTkFVX3lxTE1PN2VabEFORFRKN0xJWWpjaHFILVhuX0NtTktZN0F5Y29xZ3pJUU0wMnd1TlhLc2t3ZFF6b3M4TjRXOVNIdnMxakVqWnkwZw?oc=5
+
+## 2026-12-16
+
+- [素材级] 《布雷西亚：展览、文物修复及动画节——2027年博物馆活动计划》（Finestre sull'Arte，2026-12-16）  https://news.google.com/rss/articles/CBMizgFBVV95cUxNdWY5VVg2Q3BtOXNBYnNEcHdhUlllNGtIZ05ZN093dG9wTWpxTERfWHRIS2tmNE4xLWVRUDdfTk5fZ2FwQW1iQnZmY3R1RGtPUG9JSDFLbVVoVDFaTUpiM1pGU1ZZeVlyQkVXSnRuR2NaZ1ktQ283dVI5WHFEcVNyaFltamFzMkZtRkFLekJobW85aGVPV2Q1Y3l4S1NHbUlDMUd5N1YtRmZJZmFORjJ4azZnTEd6VUtEZWYyWmRDVVprV1o4MnVTelZIWENWQQ?oc=5
+- [素材级] 《湘博重磅特展 “地球之灵” 开启预展 超多海外文物首次来到中国》（红网，2026-12-15）  https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1vOUx0cXktTUFkT2VuLU0tMVdYTkxJZmxCbU5NakVSSlY1X2tQWTV0VVpnNmZZWlhGa05ONXR0Y2pnQ0w0dnZmYUZkeHBldjY3QS1qVDBLUHFHVUtjREVfTzNMc3BlR2M?oc=5
