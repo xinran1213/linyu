@@ -1,5 +1,39 @@
 {
-  "generated_at": "2026-12-17T10:57:29+08:00",
-  "date": "2026-12-17",
-  "items": []
+  "generated_at": "2026-12-18T09:54:21+08:00",
+  "date": "2026-12-18",
+  "items": [
+    {
+      "id": "94ca4040a167",
+      "title": "教育部公布2027年全国硕士研究生招生考试违法违规行为举报电话",
+      "source": "新华网",
+      "date": "2026-12-17",
+      "summary": "",
+      "level": "negative",
+      "sensitive": true,
+      "group": "life",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5Qd0tjUlZJLW1wMkV3NXpyM2VoY0oyVmo2c2w1M0dReXlYTVI0Y2ExWjZHeVBvMk5TcTRodndFbjFMQ0N6NmF1TGNjRzBZbkR6MWtLd0V0c1lGWmNjQmZQVDItRGcxZlpwbU15NVZ5OG9LOHJRZnFsQzY0UFRxXzg?oc=5"
+    },
+    {
+      "id": "f36ab5398aaf",
+      "title": "卡林：博物馆不只是收藏文物 更是连接世代文化传承桥梁",
+      "source": "诗华日报",
+      "date": "2026-12-17",
+      "summary": "",
+      "level": "material",
+      "sensitive": false,
+      "group": "work",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBWSXdKZHAwNVhVTHRkSU16V2dQVkFXOFQyc2poVVQwQUZNU2J1V19ZQ21Cc3RBdGxLSWE0WnV6Y0NBT2plc0QzZUtJckJOUQ?oc=5"
+    },
+    {
+      "id": "ead6248c70e3",
+      "title": "特克斯博物馆新添五件文物 最早可到春秋战国",
+      "source": "中新网·新疆",
+      "date": "2026-12-17",
+      "summary": "",
+      "level": "material",
+      "sensitive": false,
+      "group": "work",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPSUpBSjY1ZUxxak1MNmFLX252NVRkMG01eUs0SUhSVDJBd2NndGwtSjRSMk1vNHlvWmFRSWRUYnR4dmt3RFdacnd4a3ROdlVCVUxNVHhleXo0S1dRdlpXM0kwbDhxc0NNdzczeEFpeXRCa2F4V3U2SEIxUl9CWW9TVWNxRQ?oc=5"
+    }
+  ]
 }

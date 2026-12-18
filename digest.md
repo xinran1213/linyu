@@ -221,3 +221,9 @@
 ## 2026-12-17
 
 - （今日无符合条件的新条目）
+
+## 2026-12-18
+
+- [负面大新闻·她的近况] 《教育部公布2027年全国硕士研究生招生考试违法违规行为举报电话》（新华网，2026-12-17）  https://news.google.com/rss/articles/CBMif0FVX3lxTE5Qd0tjUlZJLW1wMkV3NXpyM2VoY0oyVmo2c2w1M0dReXlYTVI0Y2ExWjZHeVBvMk5TcTRodndFbjFMQ0N6NmF1TGNjRzBZbkR6MWtLd0V0c1lGWmNjQmZQVDItRGcxZlpwbU15NVZ5OG9LOHJRZnFsQzY0UFRxXzg?oc=5
+- [素材级] 《卡林：博物馆不只是收藏文物 更是连接世代文化传承桥梁》（诗华日报，2026-12-17）  https://news.google.com/rss/articles/CBMiTkFVX3lxTFBWSXdKZHAwNVhVTHRkSU16V2dQVkFXOFQyc2poVVQwQUZNU2J1V19ZQ21Cc3RBdGxLSWE0WnV6Y0NBT2plc0QzZUtJckJOUQ?oc=5
+- [素材级] 《特克斯博物馆新添五件文物 最早可到春秋战国》（中新网·新疆，2026-12-17）  https://news.google.com/rss/articles/CBMigwFBVV95cUxPSUpBSjY1ZUxxak1MNmFLX252NVRkMG01eUs0SUhSVDJBd2NndGwtSjRSMk1vNHlvWmFRSWRUYnR4dmt3RFdacnd4a3ROdlVCVUxNVHhleXo0S1dRdlpXM0kwbDhxc0NNdzczeEFpeXRCa2F4V3U2SEIxUl9CWW9TVWNxRQ?oc=5
