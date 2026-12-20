@@ -231,3 +231,8 @@
 ## 2026-12-19
 
 - [素材级] 《十四载埋首残卷故纸 她与母亲接力在杜甫草堂修古籍｜文化中国行·文物医生》（川观新闻，2026-12-18）  https://news.google.com/rss/articles/CBMiTkFVX3lxTE5NVUVaUkI2UllQeHhZTlFrNjlESTJVbU9uU3ZNTzVFeHlvQWp4d0R1TGMyQklkYTNmcE9IRE01N3k1SzREUWR0TDk3aGVLZw?oc=5
+
+## 2026-12-20
+
+- [素材级·她的近况] 《考研首日，南京有雪更有爱！》（新华网江苏频道，2026-12-19）  https://news.google.com/rss/articles/CBMidEFVX3lxTFBVWmNRU2xYTE9ZV3M5bWpPcE1LVWdBQ251RDY1Ty1VNnl3WU9FYTZHUjdjSTlMbEVOMEFQWlhJZVBVb1hVTThnclJYeXE1WW94bHJ2SFdGcmRNam5oQk5ScHNBc0hQT2ZOR2QzeGJndGRqZFhF?oc=5
+- [素材级] 《秦岭博物馆“北上先锋红心向党——红二十五军长征革命文物联展”荣获2026年革命文物宣传展示活动精品项目》（凤凰网，2026-12-17）  https://news.google.com/rss/articles/CBMiTEFVX3lxTE0tMy1HOEhHajU4RjNGWFVkRlBtLXA0NWRzc3hSYmdfeHNFU0Q2WVN1VklFQlhTS19hYTFRNFpxbHNLYTFRdEEyNUV3c1A?oc=5
