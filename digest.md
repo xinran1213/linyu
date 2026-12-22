@@ -240,3 +240,8 @@
 ## 2026-12-21
 
 - [素材级·她的近况] 《广东省2027年全国硕士研究生招生考试（初试）结束，成绩预计明年1月底前发布》（广州日报新花城，2026-12-20）  https://news.google.com/rss/articles/CBMiigFBVV95cUxOek9VSHRoS1hzN2szLWxsS1pFSjBUSDNfczBUaU0wb0hrYzE2OW9mQjNSd01jUTBFMWVQSFJJOWNmaHB3MjFFZUM1bS03S0tKSEYwZHVVVmNJb05BOXBRRnFjNk45dmhSWTExWGs4Y0pXaThxR0toTV9UeDFsTnUybWdVZWlybDllZVE?oc=5
+
+## 2026-12-22
+
+- [素材级·她的近况] 《2027年全国硕士研究生招生考试开考》（新华网，2026-12-20）  https://news.google.com/rss/articles/CBMiggFBVV95cUxNS2ZPT040SzZTSXZFRjlOWDIxRmtiSnV1dzNTczVYRm15bWZwa2ctWkRBbFl6S3ZpOVVVbGtKbURvVUtreFM5c3M0cGh0UVJzWV84eHYtTldyU3FBbk1UM2JXZmJ2UTgwUi1PS1ZnYnJ3WnBKRks2N3pnRGUtbDBUS2V3?oc=5
+- [素材级] 《跨个“文博年”！来南京博物馆大道打卡“零点博物馆”》（紫牛新闻，2026-12-21）  https://news.google.com/rss/articles/CBMiekFVX3lxTE5ZRWhKbmZibE1hMGhJOV9BTW45OXRjVTJkZ2hnVURpdmU2cUhiR1dDamN2eFZKUzdKTUlMTDhFVnczamp4bUtIalBJWUh2eFdlRXU0UUc0LW1xWVdrdnZtaWZ6WFZQa1A1d2Y1RzR4c1VzeVdrNG80Z0Fn?oc=5
