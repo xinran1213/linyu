@@ -251,3 +251,7 @@
 - [素材级] 《“人与石的对话——贺兰山岩画特展”在福建闽越王城博物馆举办- 文教》（东南网，2026-12-22）  https://news.google.com/rss/articles/CBMibEFVX3lxTFBzX0tkZk0wYlhoVTBEbmFhQVJBMUlBbmhwSlhxRFhRZnJ3QU1lV1NWMDVNcHZtQ1dzZ2NLZk1pY2d4S1NSVDVic1ptUkVuNjlmRnpza0MtcHpaeUJNa2ZuSUt6dTJ0bks0bXB4MA?oc=5
 - [素材级] 《【图集】中国国博展出近400件套回归文物 包括“曾伯克父”青铜组器》（联合早报，2026-12-23）  https://news.google.com/rss/articles/CBMia0FVX3lxTE1JUWhOcGNtclBuTk5taVYwdHdSTkFIb1BoaTZNQXBuQmdDbTBSLThnTTJSUE9XdUxFdDF1aEUzRFhfdVdIaUhJclNkWHp5VHFJNzVhQjVwZjJnVHpmOUhfXzI1Y0o0ZzdWdFlj?oc=5
 - [素材级] 《“万里同归——新时代文物追索返还成果展”在中国国家博物馆开幕_全球_新闻》（华人头条，2026-12-22）  https://news.google.com/rss/articles/CBMiY0FVX3lxTE1XMjhSeUpJb1RGS2FFWUFUckFNdDd4V1Z5V0tiUk1kazQxY2dadkV3X2huMVZyREtUZ1p4YldlMXR4SEVVNjUyblJMWjZoYVEwV3Zpd2tLUkxicnRDZXZiNVphOA?oc=5
+
+## 2026-12-24
+
+- （今日无符合条件的新条目）
