@@ -259,3 +259,9 @@
 ## 2026-12-25
 
 - （今日无符合条件的新条目）
+
+## 2026-12-26
+
+- [素材级] 《2026年12月开展 神游——傅抱石《九歌》人物画展 南京博物院》（微博，2026-12-25）  https://news.google.com/rss/articles/CBMibkFVX3lxTE9HTm9OU08yOE1TYXlPM3oxVGhZaF9JYXR5VkJNQzBMTTFLaVA2QXNQOVhyRlN0TURjRUdhLTI4SjBuM0pQdExsLXFiLW5HaDZQc2xiMWdZT3NuMVlTdUI3UVJoRXc1dkZoR0JvaUln?oc=5
+- [素材级] 《南京博物院很大，金缕玉衣在了，银缕玉衣却去台湾出差了？|南京博物院|老蒋|金缕玉衣|银缕玉衣》（新浪网，2026-12-24）  https://news.google.com/rss/articles/CBMiY0FVX3lxTE5MNjdWdndKNmswT1dsMXkzSkFfTVl2a2JBUjVkU3hUaDJjZzNJRExlWWtpbjFySjhTMm1DS1pqRzZnR3hQOFdMUVA5U1h4WHdlcXY1dU5Wbk1hRlNNQVZNeWZsZw?oc=5
+- [素材级] 《南京博物院、中山陵、纪念馆2027年1月门票预约时间表！附预约入口》（腾讯新闻，2026-12-23）  https://news.google.com/rss/articles/CBMiVkFVX3lxTFBmc0owWmtNMWVsUEhHTVFvSDVqZXFkUldIa1RVNUxGZWFVRkRFNW9MMkdBZUVzVHhUMDk3V0ZYUHVZdEZTTkxFc3FOeFg3Q3JDdkRBeER3?oc=5
