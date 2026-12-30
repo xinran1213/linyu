@@ -281,3 +281,7 @@
 - [素材级] 《#南京博物院院长王奇志被免职#》（搜狐网，2026-12-28）  https://news.google.com/rss/articles/CBMiiwNBVV95cUxNM3JiXzBvaGcxUGtCdE1xZmFBTGQ5eHdYVWhFelVJaFdhV3QtRzlZODFTMGdYbUE2VVRNaV9UMVJSZi1Mb19YeDdSVlB3Y21sb0F1NmJrbUZHaFdmNEJqcFZvdW5Ibi1JYWh3ak9JSEloNGh6eFJydmotMktnSEdyYW5nUUR2LS1fQ1piaUpMdVdEdFhNYTlsZlR0dHhoaHphZVc5Wnp6dGt3X0FoMGs5dFAtSWY1QkVxOXlJLWxqRERhWEstbmxWM0tyMWpNRTVyUWRCSkYxVHdpS3dRdnc0bUxTcVZJUkt0dzNSN2RGenEwb2lhYlhBOEJOVGhaX2gzUU5nMW5jWk93d05xWlRtVkUwcjVHbWlSek1oX0FnckJRbU94aDBBVFh6STZ2NXo4TlVrSUtKQUk3WmpWWEhWdE15cTV4OGszT3FGSU5yd3RBeXRhaHVGaDNvVDZGMm9zdUNJNV9nTjVHUkc3ZHRnMGdJeGRiaEpDSFBzRmtiR2NKMEh4UjhOQXlOVQ?oc=5
 - [素材级] 《国家文物局 中央网信办关于开展2027年度“博物馆里读中国——弘扬中华优秀传统文化、培育社会主义核心价值观”主题展览征集推介工作的通知》（国家文物局，2026-12-28） — 各省、自治区、直辖市文物局(文化和旅游厅/局)、网信办，新疆生产建设兵团文物局、网信办，中央和国家有关部门所属博物馆：  https://www.ncha.gov.cn/art/2026/12/28/art_2318_48815.html
 - [素材级] 《科技对话巴蜀文脉：PixTV以AI视频助力四川博物院“巴蜀瑰宝”特展出》（微博，2026-12-28）  https://news.google.com/rss/articles/CBMihAFBVV95cUxOeHlheDhjZFFIZWVlSHE4R1VEVS0yeVBUaXVCUl95cjNBMWh6bFl5MjVIblJzY3NPd3BFVm13eS1wWGNabWVhNnV4N2FRX2t6UFFyd1lWZExMMzI0ZVRkczdNdkZNQjVrRU1JSUVSYmR1N1oxMGVfS1ZLLUF5OUQwLVotMFk?oc=5
+
+## 2026-12-30
+
+- [素材级·她的近况] 《考研人数一直减少，招生规模却在扩大，什么信号- 湖北日报新闻客户端》（湖北日报传媒集团，2026-12-29）  https://news.google.com/rss/articles/CBMiWEFVX3lxTE8zSkN2YVd0OUFkWDFhbS1ZUjNsRjdYMWhVMlV3TERXN09xMmI5U3RoUWcwTk1tc3lUeEhtbEQtcTBIa3Y4WUozYU9IeDJ0MEUwT21ZM1pqcGs?oc=5
