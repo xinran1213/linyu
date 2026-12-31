@@ -285,3 +285,8 @@
 ## 2026-12-30
 
 - [素材级·她的近况] 《考研人数一直减少，招生规模却在扩大，什么信号- 湖北日报新闻客户端》（湖北日报传媒集团，2026-12-29）  https://news.google.com/rss/articles/CBMiWEFVX3lxTE8zSkN2YVd0OUFkWDFhbS1ZUjNsRjdYMWhVMlV3TERXN09xMmI5U3RoUWcwTk1tc3lUeEhtbEQtcTBIa3Y4WUozYU9IeDJ0MEUwT21ZM1pqcGs?oc=5
+
+## 2026-12-31
+
+- [素材级] 《新疆文物修复师：希望能带动更多年轻人愿意参与这个行业》（中新网·新疆，2026-12-30）  https://news.google.com/rss/articles/CBMihgFBVV95cUxNM01Fb3hNOHo4LWVVTWVEWllYQUxNdDdSMW9zUjhtc0FseW5kZHl1U3ltWkg1cDFHTXUxd3pSS1NnNjVMb3R3N3BGWUp6QkRVQnh1VUs3a0t2OXVXN0M4R1dyXzRuZnJrV0pNZ1N4TTduNVA2S2dLRVcyaGNMb1EwUThidHhPdw?oc=5
+- [素材级] 《“风自洛来——洛阳博物馆藏文物精品展”预展在福州举行》（中国新闻网，2026-12-30）  https://news.google.com/rss/articles/CBMiaEFVX3lxTFB1M3hJbHlTRTc5OFRxYTNRZzlzMklvR2FURGZuRkYyUTFxOHpHRTJTLWpPWWVnWDMzVnlyd241dVQwSVJaVUx3eTN1S3pINURValRER1lJckc0SXV2NVBuREpNZ0g4dlB0?oc=5
