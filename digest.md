@@ -290,3 +290,9 @@
 
 - [素材级] 《新疆文物修复师：希望能带动更多年轻人愿意参与这个行业》（中新网·新疆，2026-12-30）  https://news.google.com/rss/articles/CBMihgFBVV95cUxNM01Fb3hNOHo4LWVVTWVEWllYQUxNdDdSMW9zUjhtc0FseW5kZHl1U3ltWkg1cDFHTXUxd3pSS1NnNjVMb3R3N3BGWUp6QkRVQnh1VUs3a0t2OXVXN0M4R1dyXzRuZnJrV0pNZ1N4TTduNVA2S2dLRVcyaGNMb1EwUThidHhPdw?oc=5
 - [素材级] 《“风自洛来——洛阳博物馆藏文物精品展”预展在福州举行》（中国新闻网，2026-12-30）  https://news.google.com/rss/articles/CBMiaEFVX3lxTFB1M3hJbHlTRTc5OFRxYTNRZzlzMklvR2FURGZuRkYyUTFxOHpHRTJTLWpPWWVnWDMzVnlyd241dVQwSVJaVUx3eTN1S3pINURValRER1lJckc0SXV2NVBuREpNZ0g4dlB0?oc=5
+
+## 2027-01-01
+
+- [素材级] 《《文物保护修复日志》》（CCTV节目官网，2026-12-31）  https://news.google.com/rss/articles/CBMibkFVX3lxTE1OOU13NDFhNFU0RlU4RkFTMzJ2NFhKVkFIbDlYSVZjR0p4Y1pDeURZSElDa3FGY2FBaGNmaUJFZ0Z1VVc3bndBNE9fbTlwcWR1Z2dLVzVXdDYzOWNuaDlrcXcwNGgxZ3dxc0ZnRHpB?oc=5
+- [素材级] 《跨年不只倒计时，南京博物馆大道织就“日+夜”全时迎新动线》（紫牛新闻，2026-12-31）  https://news.google.com/rss/articles/CBMib0FVX3lxTE44MVB3by1vWmFuWDRmcmlkVmFxVENPTFdxWlFtQnpCVVNMeEFxMFhVTDdjZ19Lc3NrRGJIUm1qZkhCbGlwWVh3OTkxZkMzVGhfRFM3eVkwb1Y0MnQ4Y3hxU1Ewb1RtVFI3T1l0YWppbw?oc=5
+- [素材级] 《“小动物 大吉祥”元旦开展，济南市博物馆奉上假期文化大餐》（搜狐网，2026-12-31）  https://news.google.com/rss/articles/CBMijAFBVV95cUxOTXV4dlRvYlVTbVRQbUhXWnFFTm1DZC1hbkUzYXAyYy1EWUMzcWc1NmJnRXlSVktsMDdhOWFQRklkNXRkT0NDNloxVmg1S09sdDRkTnJtVmVxbVlDc0dDTGdBeTExaEhlNlJFQkN5UzF1a1MxRU5ERWRYY3R2ZmluaWt2a1lXZ3Vxc0VLSw?oc=5
