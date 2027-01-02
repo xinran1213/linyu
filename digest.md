@@ -296,3 +296,9 @@
 - [素材级] 《《文物保护修复日志》》（CCTV节目官网，2026-12-31）  https://news.google.com/rss/articles/CBMibkFVX3lxTE1OOU13NDFhNFU0RlU4RkFTMzJ2NFhKVkFIbDlYSVZjR0p4Y1pDeURZSElDa3FGY2FBaGNmaUJFZ0Z1VVc3bndBNE9fbTlwcWR1Z2dLVzVXdDYzOWNuaDlrcXcwNGgxZ3dxc0ZnRHpB?oc=5
 - [素材级] 《跨年不只倒计时，南京博物馆大道织就“日+夜”全时迎新动线》（紫牛新闻，2026-12-31）  https://news.google.com/rss/articles/CBMib0FVX3lxTE44MVB3by1vWmFuWDRmcmlkVmFxVENPTFdxWlFtQnpCVVNMeEFxMFhVTDdjZ19Lc3NrRGJIUm1qZkhCbGlwWVh3OTkxZkMzVGhfRFM3eVkwb1Y0MnQ4Y3hxU1Ewb1RtVFI3T1l0YWppbw?oc=5
 - [素材级] 《“小动物 大吉祥”元旦开展，济南市博物馆奉上假期文化大餐》（搜狐网，2026-12-31）  https://news.google.com/rss/articles/CBMijAFBVV95cUxOTXV4dlRvYlVTbVRQbUhXWnFFTm1DZC1hbkUzYXAyYy1EWUMzcWc1NmJnRXlSVktsMDdhOWFQRklkNXRkT0NDNloxVmg1S09sdDRkTnJtVmVxbVlDc0dDTGdBeTExaEhlNlJFQkN5UzF1a1MxRU5ERWRYY3R2ZmluaWt2a1lXZ3Vxc0VLSw?oc=5
+
+## 2027-01-02
+
+- [素材级] 《《文物保护修复日志》第2集：文物修复研发的路上 还要经过一道又一道考验》（CCTV节目官网，2026-12-30）  https://news.google.com/rss/articles/CBMidkFVX3lxTFBLMFVBT0dtRDBVZm45Nk5TdnFBMXBWU3lFS1U1eDJLRU5mSnlSWktDZXdWOGhhUVpyVFE4X3JNajhENUR2c0JqMl9pRmVfU3VRbFd6OVJzYmFZdmV2TTRTWTZSem1RSElmTjdYLWFCbU0yVUR1bmc?oc=5
+- [素材级] 《圆明园兽首暨海外回流文物特展收官在即，昆山戏曲百戏博物馆元旦活动精彩纷呈》（紫牛新闻，2027-01-01）  https://news.google.com/rss/articles/CBMiaEFVX3lxTE1lSlk2WTAxV0NkWDV3TmhjTUZHWXZWUHhJcHJFTlItMGh4eU5ORG5BQUlFVUJsM1dWSVpESkdrY1h2V2JYNnY4LTVsQ1ZJVHh4X204eGU0dXV6YUdvSFJYa0tpQ083Ri02?oc=5
+- [素材级] 《博物馆预防性保护实战：库房温湿度联动调控系统搭建心得》（腾讯云，2027-01-01）  https://news.google.com/rss/articles/CBMic0FVX3lxTE5xTTdlaHlnTmRCaG8xaE5DX25lQk90TkpUMDdreFR2Tm9TQUNuNjl4ZUY0MFRkRi1EODBXSmVLTi1pRk14LUx2RC1RRWUzX0JQa3FOdHF1RW1XUWM1MVZKY29tZnlCR2ZwZ1dSRDBEanZEWkU?oc=5
